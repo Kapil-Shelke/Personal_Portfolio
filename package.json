@@ -1,8 +1,8 @@
 {
   "name": "kapil-portfolio",
-  "homepage": "https://github.com/Kapil-Shelke/My-Portfolio",
   "version": "0.1.0",
   "private": true,
+  "homepage": ".", 
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "@tailwindcss/postcss": "^4.1.18",
